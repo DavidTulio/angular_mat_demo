@@ -1,0 +1,202 @@
+/* ===========================
+   Registration Form Styles
+   =========================== */
+
+.form-container {
+  max-width: 620px;
+  margin: 40px auto;
+  padding: 36px 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  font-family: 'Roboto', sans-serif;
+}
+
+.form-title {
+  text-align: center;
+  color: #3f51b5;
+  font-size: 1.8rem;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.form-title mat-icon {
+  font-size: 2rem;
+  height: 2rem;
+  width: 2rem;
+}
+
+/* Full-width Material fields */
+.full-width {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+/* Generic field group (radio, slider, checkbox) */
+.field-group {
+  margin-bottom: 20px;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.95rem;
+  color: rgba(0, 0, 0, 0.6);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+/* Radio group */
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.radio-error,
+.checkbox-error {
+  font-size: 0.75rem;
+  color: #f44336;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Slider */
+.slider-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skill-slider {
+  flex: 1;
+}
+
+.slider-label {
+  font-size: 0.8rem;
+  color: rgba(0, 0, 0, 0.54);
+  white-space: nowrap;
+}
+
+/* Checkbox */
+.checkbox-group {
+  padding: 8px 0;
+}
+
+.terms-link {
+  color: #3f51b5;
+  text-decoration: none;
+}
+
+.terms-link:hover {
+  text-decoration: underline;
+}
+
+/* Buttons */
+.button-container {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  justify-content: center;
+}
+
+.submit-btn {
+  min-width: 140px;
+  height: 44px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.reset-btn {
+  min-width: 120px;
+  height: 44px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Submitted data display */
+.submitted-data {
+  margin-top: 36px;
+  padding: 24px;
+  background: linear-gradient(135deg, #e8f5e9 0%, #f1f8e9 100%);
+  border-radius: 12px;
+  border-left: 5px solid #4caf50;
+}
+
+.submitted-data h3 {
+  color: #2e7d32;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 1.2rem;
+}
+
+.data-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.data-row {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.07);
+}
+
+.data-row:last-child {
+  border-bottom: none;
+}
+
+.data-label {
+  font-weight: 600;
+  color: #555;
+  min-width: 140px;
+}
+
+.data-value {
+  color: #333;
+}
+
+/* Error summary */
+.error-summary {
+  margin-top: 24px;
+  padding: 16px 20px;
+  background: #ffebee;
+  border-radius: 8px;
+  border-left: 5px solid #f44336;
+  color: #c62828;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .form-container {
+    margin: 16px;
+    padding: 24px 20px;
+  }
+
+  .data-label {
+    min-width: 110px;
+  }
+
+  .button-container {
+    flex-direction: column;
+  }
+
+  .submit-btn,
+  .reset-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
